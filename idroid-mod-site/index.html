@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0f1c">
+  <meta name="description" content="iDroid-Mod 社区版：在 Android 上原生运行 iOS，Linux 4.9 内核也能跑，无 Root、无刷机、无 CPU 模拟。由 KNHX STUDIOS 维护，基于 tiann 的 iDroid。">
+  <meta property="og:title" content="iDroid-Mod Community Edition">
+  <meta property="og:description" content="把 iOS 装进 Android。社区驱动，开放源代码。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/screenshot-home.png">
+  <title>iDroid-Mod · Community Edition</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="iDroid-Mod 首页">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <span class="brand-word">iDroid<span class="brand-dash">-</span>Mod</span>
+        <span class="brand-badge">Community</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="#overview">概览</a>
+        <a href="#features">特性</a>
+        <a href="#whats-new">更新</a>
+        <a href="#credits">署名</a>
+        <a href="#community">QQ群</a>
+        <a class="nav-github" href="https://github.com/hanliangwei001/idroid-mod" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> COMMUNITY EDITION</p>
+          <h1>把 iOS，<br><span class="gradient-text">装进 Android。</span></h1>
+          <p class="lede">iDroid-Mod 社区版让 iPhone 的 iOS 在你的 Android 手机上原生运行——不是模拟器，不是虚拟机，也不需要 Root 或刷机。最大的特点：<b>连 Linux 4.9 内核的老设备也能跑。</b></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://idroidmod.pgrm.top/latest.apk">
+              <span>下载 APK</span><span aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/hanliangwei001/idroid-mod" target="_blank" rel="noreferrer">
+              <span>查看源码</span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="hero-meta" aria-label="项目信息">
+            <span>GPL-3.0-or-later</span>
+            <span>arm64 · 6GB+</span>
+            <span class="kernel-badge">Linux 4.9 内核支持</span>
+          </div>
+        </div>
+
+        <div class="hero-device-wrap" aria-label="iDroid-Mod 运行 iOS 的实机截图">
+          <div class="device-glow" aria-hidden="true"></div>
+          <div class="device">
+            <div class="device-island" aria-hidden="true"></div>
+            <img src="assets/screenshot-home.png" alt="iDroid-Mod 在小米手机上运行 iOS 主屏幕" width="1080" height="2340" loading="eager">
+          </div>
+          <div class="float-card float-card-a glass">
+            <span class="pulse"></span>
+            <div><b>Metal → Vulkan</b><small>Turnip · 硬件加速</small></div>
+          </div>
+          <div class="float-card float-card-b glass">
+            <div class="avatar" aria-hidden="true">K</div>
+            <div><b>KNHX STUDIOS</b><small>社区版维护</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <div class="section-head reveal">
+        <p class="eyebrow">OVERVIEW</p>
+        <h2>一个 App，跑起完整的 iOS。</h2>
+        <p>ikernel 在用户态接替 XNU 内核，iOS 进程直接跑在手机的 arm64 CPU 上。没有 CPU 指令翻译，也没有虚拟机。</p>
+      </div>
+      <div class="stats reveal">
+        <div class="stat glass"><b>0</b><span>Root / 刷机需求</span></div>
+        <div class="stat glass"><b>0</b><span>CPU 指令翻译</span></div>
+        <div class="stat glass"><b>∞</b><span>持续更新</span></div>
+        <div class="stat glass"><b>GPL</b><span>开放源代码</span></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="section-head reveal">
+        <p class="eyebrow">FEATURES</p>
+        <h2>为日常使用而调校。</h2>
+        <p>社区版在原版基础上继续打磨内存、帧率与后台存活，让老旗舰也能稳定运行。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>原生 arm64 速度</h3>
+          <p>iOS 代码直接在手机处理器上执行，没有 CPU 模拟，进入桌面后响应接近原生。</p>
+        </article>
+        <article class="feature glass reveal kernel-feature">
+          <div class="icon" aria-hidden="true">4.9</div>
+          <h3>Linux 4.9 内核也能跑</h3>
+          <p>社区兼容补丁为旧内核补上 <code>MAP_FIXED_NOREPLACE</code> 回退与旧内核系统调用适配，不再要求 4.19+；小米 CC9 / Mi 9 Lite 等老旗舰也能运行。</p>
+        </article>
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>无 Root · 无刷机</h3>
+          <p>普通 Android App，安装即用；不影响 Android 系统和数据，也不需要解锁 Bootloader 或刷入任何内核。</p>
+        </article>
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>Metal → Vulkan</h3>
+          <p>通过 reims-vgpu 与 metal2vulkan 把 Metal 图形调用翻译到 Vulkan，发挥 Adreno GPU 的硬件绘制能力。</p>
+        </article>
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>内存策略优化</h3>
+          <p>为 Android 预留 512MB 内存，降低整进程被 LMK 结束的风险；同时压缩 GPU Surface 内存占用。</p>
+        </article>
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">◐</div>
+          <h3>锁屏后台保活</h3>
+          <p>前台服务配合 PARTIAL_WAKE_LOCK，锁屏后 CPU 不中断，iOS 定时器与后台进程继续运行。</p>
+        </article>
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">◌</div>
+          <h3>帧节奏调校</h3>
+          <p>启用 adaptive-phase 帧相位，减少输入延迟与长帧抖动；默认 Reduce Transparency / Reduce Motion 降低合成开销。</p>
+        </article>
+        <article class="feature glass reveal">
+          <div class="icon" aria-hidden="true">♡</div>
+          <h3>社区与署名传承</h3>
+          <p>保留原作者 tiann（weishu）及贡献者的署名与 GPL 授权，在此之上由 KNHX STUDIOS 进行社区维护。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="whats-new">
+      <div class="section-head reveal">
+        <p class="eyebrow">WHAT'S NEW</p>
+        <h2>社区版更新。</h2>
+        <p>不是换皮，是把能跑、能留、能维护放在第一位。</p>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <span class="version-chip">更新</span>
+          <div><h3>社区品牌与主界面</h3><p>应用更名为 iDroid-Mod，欢迎页与「关于」页面加入 KNHX STUDIOS 社区版署名，同时保留原 iDroid 作者信息。</p></div>
+        </div>
+        <div class="timeline-item kernel-timeline">
+          <span class="version-chip">内核</span>
+          <div><h3>Linux 4.9 内核支持</h3><p>社区版最大特点：为 Linux 4.9 提供内核兼容补丁，让原版 iDroid 要求 4.19+ 的门槛降到 4.9，老旗舰也能上车。</p></div>
+        </div>
+        <div class="timeline-item">
+          <span class="version-chip">更新</span>
+          <div><h3>内存与后台稳定</h3><p>为 Android 预留内存、降低 GPU surface 占用、解除幻影进程限制；后台服务持有唤醒锁，锁屏不再被系统回收。</p></div>
+        </div>
+        <div class="timeline-item">
+          <span class="version-chip">更新</span>
+          <div><h3>帧率与流畅度</h3><p>启用帧相位自适应，开启 Reduce Transparency 与 Reduce Motion，弱化毛玻璃与复杂动画合成，让老设备运行更稳。</p></div>
+        </div>
+        <div class="timeline-item">
+          <span class="version-chip">更新</span>
+          <div><h3>完全开源</h3><p>源码、构建脚本与修改说明全部公开在 GitHub，遵循 GPL-3.0-or-later。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="credits">
+      <div class="section-head reveal">
+        <p class="eyebrow">CREDITS</p>
+        <h2>站在原作者的肩上。</h2>
+        <p>iDroid-Mod 是 iDroid 的社区分支，原作者的署名和许可不会被移除。</p>
+      </div>
+      <div class="credit-grid">
+        <article class="credit-card glass reveal">
+          <p class="credit-kicker">ORIGINAL PROJECT</p>
+          <h3>iDroid</h3>
+          <p>由 <b><a href="https://github.com/tiann" target="_blank" rel="noreferrer">@tiann</a>（weishu）</b> 与贡献者创建。ikernel、GPU 桥接、固件安装器与整个 iDroid 用户态方案来自原项目。</p>
+          <a href="https://github.com/tiann/iDroid" target="_blank" rel="noreferrer">github.com/tiann/iDroid ↗</a>
+        </article>
+        <article class="credit-card glass reveal">
+          <p class="credit-kicker">COMMUNITY EDITION</p>
+          <h3>KNHX STUDIOS</h3>
+          <p>负责 iDroid-Mod 社区版的品牌、主界面、内存与帧率调校、后台保活以及官网维护。</p>
+          <a href="https://github.com/hanliangwei001/idroid-mod" target="_blank" rel="noreferrer">github.com/hanliangwei001/idroid-mod ↗</a>
+        </article>
+      </div>
+      <p class="license-note reveal">iDroid-Mod 以 GNU GPL v3 或任何更新版本授权。原 iDroid 的名称与图片属于原项目；iDroid-Mod 与 Apple、Google 无关联，也未获得其认可。</p>
+    </section>
+
+    <section class="section section-alt" id="community">
+      <div class="section-head reveal">
+        <p class="eyebrow">COMMUNITY</p>
+        <h2>加入 QQ 交流群</h2>
+        <p>遇到问题、反馈 Bug、获取最新版本，欢迎加入 iDroid-Mod 社区交流群。</p>
+      </div>
+      <div class="qq-grid reveal">
+        <article class="qq-card glass">
+          <div class="qq-mark" aria-hidden="true">1群</div>
+          <div>
+            <p class="qq-kicker">iDroid-Mod 交流群</p>
+            <b class="qq-number">1138729020</b>
+          </div>
+          <button class="btn btn-copy" type="button" data-copy="1138729020">复制群号</button>
+        </article>
+        <article class="qq-card glass">
+          <div class="qq-mark" aria-hidden="true">2群</div>
+          <div>
+            <p class="qq-kicker">iDroid-Mod 交流群</p>
+            <b class="qq-number">1135206067</b>
+          </div>
+          <button class="btn btn-copy" type="button" data-copy="1135206067">复制群号</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section download" id="download">
+      <div class="download-card glass reveal">
+        <p class="eyebrow">GET STARTED</p>
+        <h2>把你的旧手机，变成一台 iPhone。</h2>
+        <p>下载 iDroid-Mod 最新版，安装后按首次启动向导操作。首次启动需要下载 iOS 固件并等待几分钟。</p>
+        <div class="hero-actions center">
+          <a class="btn btn-primary" href="https://idroidmod.pgrm.top/latest.apk"><span>下载最新版 APK</span><span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="https://github.com/hanliangwei001/idroid-mod" target="_blank" rel="noreferrer"><span>GitHub 仓库</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="online-check" aria-live="polite">
+          <button class="btn btn-check" id="checkUpdate" type="button"><span>在线检查更新</span><span aria-hidden="true">↻</span></button>
+          <p id="updateStatus">从更新服务器检查最新版本</p>
+        </div>
+        <div class="req-grid">
+          <div><b>系统</b><span>Android 11+</span></div>
+          <div><b>处理器</b><span>arm64 + LSE atomics</span></div>
+          <div><b>内存</b><span>6GB 起，8GB 推荐</span></div>
+          <div><b>内核</b><span>Linux 4.9+（社区兼容补丁；原版要求 4.19+）</span></div>
+        </div>
+        <p class="gpu-warning">GPU 兼容性提示：Mali-G710 MC10 等只暴露 Vulkan 1.1/1.2、且缺少 <code>shaderInt64</code>、<code>shaderDemoteToHelperInvocation</code>、<code>pipelineCreationCacheControl</code> 的设备，reims-vgpu 会返回 <code>REFUSED</code>（status 5）。当前版本已支持自动回退到 <b>CPU 渲染</b>，可以运行但较慢；Linux 4.9 兼容不等于 GPU 驱动兼容。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="" width="30" height="30">
+        <div><b>iDroid-Mod</b><span>Community Edition</span></div>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/tiann/iDroid" target="_blank" rel="noreferrer">原项目 iDroid</a>
+        <a href="https://github.com/hanliangwei001/idroid-mod" target="_blank" rel="noreferrer">开源仓库</a>
+        <a href="#credits">署名与许可</a>
+      </div>
+      <p class="footer-fine">Based on iDroid by tiann (weishu) and contributors. Community edition maintained by KNHX STUDIOS. GPL-3.0-or-later. Not affiliated with Apple or Google.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
